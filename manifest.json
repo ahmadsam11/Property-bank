@@ -1,0 +1,19 @@
+{
+  "name": "بنك العقارات - Real Estate Bank",
+  "short_name": "بنك العقارات",
+  "description": "تصفح عقارات البنوك الأردنية المعروضة للبيع: شقق، أراضي، فلل، ومباني تجارية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F2027",
+  "theme_color": "#14313C",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
